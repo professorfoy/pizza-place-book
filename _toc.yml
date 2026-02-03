@@ -1,0 +1,73 @@
+# Table of contents
+# Learn more at https://jupyterbook.org/customize/toc.html
+
+format: jb-book
+root: intro
+title: The Pizza Place Project
+
+parts:
+
+# =================================================
+# PART I — Overview of the Pizza Place Project
+# =================================================
+- caption: Part I — Overview of the Pizza Place Project
+  chapters:
+  - file: book-overview
+
+# =================================================
+# PART II — The Pizza Place Project for Corp Finance
+# =================================================
+- caption: Part II — The Pizza Place Project for Corp Finance
+  chapters:
+
+  - file: introduction
+    sections:
+    - file: overview-of-the-pizza-place-project-for-corp-finance
+
+  - file: deliverables
+    sections:
+    - file: d1-objectives
+    - file: d2-objectives
+
+  # ---- Templates ----
+  # - file: Templates Overview
+  #   sections:
+  #   - file: p1-template-d1
+  #   - file: p1-template-d2
+  #   - file: p1-template-d3
+
+  # ---- Rubrics ----
+  # - file: p1-rubrics
+  #   sections:
+  #   - file: p1-rubric-d1
+  #   - file: p1-rubric-d2
+  #   - file: p1-rubric-d3
+
+
+# =======================================================================
+# PART II — The Pizza Place Project for Managerial Accounting and Finance
+# =======================================================================
+
+# - caption: Part II — The Pizza Place Project for Managerial Accounting and Finance
+#   chapters:
+
+#   # ---- Deliverables ----
+#   - file: p2-deliverables
+#     sections:
+#     - file: p2-d1-overview
+#     - file: p2-d2-overview
+#     - file: p2-d3-overview
+
+#   # ---- Templates ----
+#   - file: p2-templates
+#     sections:
+#     - file: p2-template-d1
+#     - file: p2-template-d2
+#     - file: p2-template-d3
+
+#   # ---- Rubrics ----
+#   - file: p2-rubrics
+#     sections:
+#     - file: p2-rubric-d1
+#     - file: p2-rubric-d2
+#     - file: p2-rubric-d3
